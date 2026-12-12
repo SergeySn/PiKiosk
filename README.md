@@ -167,6 +167,7 @@ Follow the steps below to install `cage` on Pi 5.
         Set a password for `cage` user
         ```sh
         sudo passwd cage
+        sudo usermod -aG dialout cage
         ```
 
     3. Disable the default display manager(`lightdm`)
